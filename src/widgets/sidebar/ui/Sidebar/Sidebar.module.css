@@ -1,0 +1,14 @@
+.sidebar {
+    height: 100vh;
+}
+
+.logo {
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}

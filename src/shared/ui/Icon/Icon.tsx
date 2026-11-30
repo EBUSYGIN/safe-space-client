@@ -1,5 +1,5 @@
-import Archive from "@assets/archive.svg?react";
 import ArchiveRestore from "@assets/archive-restore.svg?react";
+import Archive from "@assets/archive.svg?react";
 import ArrowLeft from "@assets/arrow-left.svg?react";
 import ArrowRight from "@assets/arrow-right.svg?react";
 import Calendar from "@assets/calendar.svg?react";
@@ -13,14 +13,16 @@ import Info from "@assets/info.svg?react";
 import Logo from "@assets/logo.svg?react";
 import Monitor from "@assets/monitor.svg?react";
 import Moon from "@assets/moon.svg?react";
-import Plus from "@assets/plus.svg?react";
 import PlusSmall from "@assets/plus-small.svg?react";
+import Plus from "@assets/plus.svg?react";
 import Search from "@assets/search.svg?react";
+import Settings from "@assets/settings.svg?react";
 import Sun from "@assets/sun.svg?react";
 import Trash from "@assets/trash.svg?react";
 import Upload from "@assets/upload.svg?react";
 
 export const Icon = {
+  Settings,
   Archive,
   ArchiveRestore,
   ArrowLeft,
