@@ -20,7 +20,8 @@
     --white-50: rgba(255, 255, 255, 0.5);
 
     --secondary-gray: rgba(255, 255, 255, 0.03);
-    --input-gray: rgba(255, 255, 255, 0.02);
+    --input-gray: #a3a3a3;
+    --input-background: rgba(255, 255, 255, 0.02);
     --border-gray: rgba(255, 255, 255, 0.1);
     --white-hidden: #ffffff;
 

@@ -1,0 +1,30 @@
+.title {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-semibold);
+    line-height: normal;
+    letter-spacing: var(--letter-spacing);
+}
+
+.s {
+    font-size: var(--font-size-lg);
+}
+
+.m {
+    font-size: var(--font-size-xl);
+}
+
+.l {
+    font-size: var(--font-size-2xl);
+}
+
+.xl {
+    font-size: var(--font-size-3xl);
+}
+
+.black {
+    color: var(--black);
+}
+
+.white {
+    color: var(--white);
+}

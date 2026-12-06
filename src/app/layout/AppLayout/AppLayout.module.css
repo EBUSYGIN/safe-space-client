@@ -1,4 +1,12 @@
 .layout {
-    padding: 36px 20px;
     display: flex;
+    min-height: 100vh;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    padding: 50px;
 }

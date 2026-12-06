@@ -15,7 +15,7 @@ export function NavItem({ label, href, icon, className }: INavProps) {
         cn(styles.nav, className, { [styles.active]: isActive })
       }
     >
-      {IconComponent && <IconComponent />}
+      {IconComponent && <IconComponent className={styles.icon} />}
       <span>{label ? label : ""}</span>
     </NavLink>
   );

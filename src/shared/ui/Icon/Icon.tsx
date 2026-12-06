@@ -18,10 +18,12 @@ import Plus from "@assets/plus.svg?react";
 import Search from "@assets/search.svg?react";
 import Settings from "@assets/settings.svg?react";
 import Sun from "@assets/sun.svg?react";
+import Title from "@assets/title.svg?react";
 import Trash from "@assets/trash.svg?react";
 import Upload from "@assets/upload.svg?react";
 
 export const Icon = {
+  Title,
   Settings,
   Archive,
   ArchiveRestore,

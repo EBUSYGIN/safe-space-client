@@ -17,7 +17,7 @@
     display: flex;
     gap: 56px;
     align-items: center;
-    background-color: var(--input-gray);
+    background-color: var(--input-background);
     font-weight: 400;
     font-size: 16px;
     color: var(--white);
@@ -29,7 +29,7 @@
     padding: 4px;
     border: 1px solid var(--border-gray);
     border-radius: 3px;
-    background-color: var(--input-gray);
+    background-color: var(--input-background);
     display: flex;
     flex-direction: column;
     transform-origin: top;

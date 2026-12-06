@@ -17,6 +17,7 @@
     position: absolute;
     top: 11px;
     left: 16px;
+    color: var(--input-gray);
 }
 
 .input {
@@ -30,11 +31,16 @@
     color: var(--dark-gray);
 }
 
+.input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
 .boxed {
     padding-top: 11px;
     padding-bottom: 11px;
     padding-left: 14px;
-    background-color: var(--input-gray);
+    background-color: var(--input-background);
     border: 1px solid var(--border-gray);
     border-radius: 3px;
 }
@@ -50,8 +56,15 @@
     border-bottom: 1px solid var(--border-gray);
 }
 
+.unboxedWrapper .icon {
+    position: static;
+    flex-shrink: 0;
+}
+
 .unboxedInput {
     padding: 15px;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
     border: none;
     background-color: var(--black);
 }

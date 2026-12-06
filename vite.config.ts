@@ -14,7 +14,7 @@ export default defineConfig({
     alias: {
       "@": src(""),
       "@app": src("app"),
-      "@assets": src("assets"),
+      "@assets": src("assets/images/icons"),
       "@entities": src("entities"),
       "@features": src("features"),
       "@pages": src("pages"),

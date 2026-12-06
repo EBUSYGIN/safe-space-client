@@ -1,9 +1,9 @@
 import cn from "classnames";
 
-import type { IInputProps } from "./Input.types";
-import styles from "./Input.module.css";
-import { Icon } from "../Icon/Icon";
 import { useId } from "react";
+import { Icon } from "../Icon/Icon";
+import styles from "./Input.module.css";
+import type { IInputProps } from "./Input.types";
 
 export function Input({
   appearance = "boxed",
@@ -11,6 +11,7 @@ export function Input({
   placeholder,
   label,
   name,
+  ...props
 }: IInputProps) {
   const IconComponent = icon && Icon[icon];
   const inputId = useId();
@@ -18,11 +19,12 @@ export function Input({
   if (appearance === "unboxed") {
     return (
       <div className={styles.unboxedWrapper}>
-        {IconComponent && <IconComponent />}
+        {IconComponent && <IconComponent className={styles.icon} />}
         <label className={styles.label} htmlFor={inputId}>
           {label}
         </label>
         <input
+          {...props}
           name={name}
           id={inputId}
           placeholder={placeholder}
@@ -39,12 +41,11 @@ export function Input({
       <div className={styles.inputWrapper}>
         {IconComponent && <IconComponent className={styles.icon} />}
         <input
-          name={name}
           id={inputId}
-          placeholder={placeholder}
           className={cn(styles.input, styles[appearance], {
             [styles.hasIcon]: Boolean(icon),
           })}
+          {...props}
         />
       </div>
     </div>

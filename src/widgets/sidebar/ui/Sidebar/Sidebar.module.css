@@ -1,10 +1,13 @@
 .sidebar {
-    height: 100vh;
+    padding: 36px 20px 30px;
+    width: 100%;
+    max-width: 402px;
 }
 
 .logo {
-    display: inline-block;
-    margin-bottom: 30px;
+    display: block;
+    width: fit-content;
+    margin: 0 0 28px 6px;
 }
 
 .menu {
